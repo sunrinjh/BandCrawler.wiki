@@ -21,6 +21,20 @@
 ![](https://i.ibb.co/MMK8qjv/2020-01-28-12-49-12.png)
 
     Step 4 밴드 개발자 서비스와 밴드 계정과 연동
-Step 3를 진행했다면 뜨는 창에서 서비스 이름을 눌러줍니다. 서비스 이름을 누른 후 뜨는 창에서 밴드 계정 연동이라고 뜨는 초록색 버튼을 눌러 밴드 계정을 연동합니다. 팝업창을 밑으로 쭉 내려 **내가 가입한 모든 밴드에 접근을 허용합니다** 에 체크해주시고 동의를 누르면 연동됩니다.
+Step 3를 진행했다면 뜨는 창에서 서비스 이름을 눌러줍니다. 서비스 이름을 누른 후 뜨는 창에서 밴드 계정 연동이라고 뜨는 초록색 버튼을 눌러 밴드 계정을 연동합니다. 팝업창을 밑으로 쭉 내려 **내가 가입한 모든 밴드에 접근을 허용합니다** 에 체크해주시고 동의를 누르면 연동됩니다. 그 후 Access Token을 복사해둡니다.
 
 ![](https://i.ibb.co/0YgD1PF/2020-01-28-12-50-50.png)
+
+    Step 5 밴드 키 값 알아내기
+Step 4에서 복사해둔 토큰을 [BandListKeyGetter](https://sunrinjh.github.io/Band-List-Key-Getter/) <- 여기에 붙여넣고 확인을 누릅니다. 새로 뜨는 창에서 Ctrl + F 혹은 ⌘ + F 로 _band_key_ 를 검색해 그 뒤에있는 값을 복사해줍니다
+
+![](https://i.ibb.co/F0dhKJy/2020-01-29-7-21-54.png)
+
+원하는 밴드의 이름 찾으신 후 바로 그 뒤에 나오는 band_key의 값을 복사해주시면 됩니다.
+
+예시로
+
+`{"name":"테스트","cover":"http://coresos.phinf.naver.net/test.jpg","member_count":1,"band_key":"AA-hZ4Q0rVhryol2lk9zOV4d"}`
+
+가 나왔다면 테스트 뒤에 있는 AA-hZ4Q0rVhryol2lk9zOV4d 를 복사해주시면 됩니다. (따옴표는 복사하지마세요)
+
